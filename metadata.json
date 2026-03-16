@@ -1,0 +1,8 @@
+{
+  "name": "SpyGuard Pro",
+  "description": "A comprehensive security suite for detecting hidden surveillance devices. Features include a visual lens scanner, acoustic frequency analyzer, network vulnerability inspector, and AI-powered object analysis for physical bug detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
